@@ -1,0 +1,77 @@
+{
+  "trains": [
+    {
+      "id": "1",
+      "name": "Rajdhani Express",
+      "from": "Bhopal",
+      "to": "Delhi",
+      "date": "2026-01-10",
+      "availableSeats": 120,
+      "time": "06:30",
+      "price": 850
+    },
+    {
+      "id": "2",
+      "name": "Shatabdi Express",
+      "from": "Delhi",
+      "to": "Agra",
+      "date": "2026-01-10",
+      "availableSeats": 80,
+      "time": "08:00",
+      "price": 500
+    },
+    {
+      "id": "3",
+      "name": "Duronto Express",
+      "from": "Mumbai",
+      "to": "Pune",
+      "date": "2026-01-11",
+      "availableSeats": 150,
+      "time": "07:15",
+      "price": 400
+    },
+    {
+      "id": "4",
+      "name": "Garib Rath",
+      "from": "Bhopal",
+      "to": "Delhi",
+      "date": "2026-01-11",
+      "availableSeats": 60,
+      "time": "21:00",
+      "price": 450
+    },
+    {
+      "id": "5",
+      "name": "Vande Bharat",
+      "from": "Chennai",
+      "to": "Bangalore",
+      "date": "2026-01-12",
+      "availableSeats": 90,
+      "time": "05:45",
+      "price": 950
+    },
+    {
+      "id": "6",
+      "name": "Intercity Express",
+      "from": "Jaipur",
+      "to": "Delhi",
+      "date": "2026-01-10",
+      "availableSeats": 110,
+      "time": "14:30",
+      "price": 600
+    }
+  ],
+  "bookings": [
+    {
+      "id": "5bb8",
+      "from": "Bhopal",
+      "to": "Delhi",
+      "date": "2026-01-10",
+      "passengers": "1",
+      "train": "Rajdhani Express",
+      "time": "06:30",
+      "price": 850,
+      "status": "Confirmed"
+    }
+  ]
+}
